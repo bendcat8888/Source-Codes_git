@@ -1,5 +1,5 @@
 
-# Overall Sales Performance System  
+# Overall Sales Performance System (VFP)
 **Visual FoxPro + Python Integration**
 
 ## Overview

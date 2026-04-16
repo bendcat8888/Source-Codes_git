@@ -1,4 +1,4 @@
-# Overall Sales Performance System 
+
 # Overall Sales Performance System  
 **Visual FoxPro + Python Integration**
 
